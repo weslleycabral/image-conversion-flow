@@ -1,0 +1,11 @@
+.DS_Store
+node_modules/
+watch.log
+avif/
+webp/
+svg/
+svg-raw/
+raw/*
+benchmark/*
+!raw/.gitkeep
+!benchmark/.gitkeep
